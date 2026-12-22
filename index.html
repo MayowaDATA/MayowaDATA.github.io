@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mayowa Adeboye</title>
+<meta name="description" content="Mayowa Adeboye, data analyst and data science practitioner in Lagos. Resumes, projects, certificates and contact links.">
+<link rel="canonical" href="https://mayowadata.github.io/">
+<meta property="og:title" content="Mayowa Adeboye">
+<meta property="og:description" content="Data analyst and data science practitioner in Lagos, with AI engineering in view.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mayowadata.github.io/">
+<meta property="og:image" content="https://mayowadata.github.io/preview.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gabarito:wght@600;700&display=swap">
+<style>
+/* Colours come from the portrait artwork: pink ribbon, blue flower, yellow dashes, grey panel. */
+:root{color-scheme:light dark;--pink:#ff628f;--blue:#24b6ff;--sun:#ffb320;--k:#17181c;
+--bg:light-dark(#fff,#2a2b31);--ink:light-dark(#17181c,#f7f7f9);--soft:light-dark(#4b4d57,#c9cad2);--line:light-dark(#d9dbe1,#4a4c55);
+--gut:max(5vw,16px,calc((100vw - 1240px)/2))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-family:Gabarito,Figtree,"Segoe UI",sans-serif;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.05}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:6px}
+.band{padding:clamp(36px,5vw,68px) var(--gut)}
+.go{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="home">
+
+<style>
+.hero{position:relative;overflow:hidden}
+.pic{position:relative}
+.pic img{display:block;width:100%;height:min(84vw,440px);object-fit:cover;object-position:50% 100%}
+.rib{display:none}
+.who{padding:22px var(--gut) 28px}
+h1{font-size:clamp(34px,11.4vw,64px);line-height:.98;letter-spacing:-.015em}
+.who p{margin-top:12px;font-size:18px;line-height:1.45;max-width:34em}
+@media(min-width:640px){
+.hero{--p:min(54vw,640px);display:grid;grid-template-columns:minmax(0,1fr) var(--p);align-items:end;padding:clamp(12px,3vw,40px) max(0px,calc((100vw - 1320px)/2)) 0 0}
+.pic{order:2;width:var(--p);height:var(--p)}
+.pic img{position:relative;height:100%}
+.rib{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.who{position:relative;height:var(--p);display:grid;grid-template-rows:42.5% 16.5% 1fr;padding:0 clamp(12px,2vw,32px) 0 var(--gut)}
+h1{align-self:end;font-size:clamp(44px,7.4vw,96px)}
+h1 span{display:block}
+.who p{grid-row:3;margin:0;font-size:clamp(17px,1.75vw,23px);max-width:25em}
+}
+</style>
+<header class="hero">
+  <div class="pic">
+    <svg class="rib" viewBox="0 0 2048 2048" aria-hidden="true" fill="none" stroke="#ff628f" stroke-width="140">
+      <path d="M50 918C-170 1010-420 1135-760 1115S-1270 975-1660 990-2280 1130-2720 1100-3500 960-4600 1040"/>
+      <path d="M1767 70 1772 0C1790-200 1800-500 1800-1400"/>
+      <path d="M2 479Q-34 640 2 798Z" fill="#ff628f" stroke="none"/>
+    </svg>
+    <img src="mayowa.webp" width="1200" height="1200" alt="Black-and-white portrait of Mayowa Adeboye, smiling, framed by a pink ribbon, a blue flower and yellow dashes">
+  </div>
+  <div class="who">
+    <h1><span>Mayowa</span> <span>Adeboye</span></h1>
+    <p>Data analyst and data science practitioner in Lagos, with AI engineering in view.</p>
+  </div>
+</header>
+
+<main>
+<style>
+.links{background:var(--pink);color:var(--k);padding-top:clamp(28px,3.4vw,48px)}
+.cv{display:grid;gap:12px}
+.cv a{display:flex;align-items:center;gap:14px;min-height:68px;padding:12px 26px;border-radius:99px;background:var(--sun);text-decoration:none;font:700 clamp(20px,2.3vw,27px)/1.1 Gabarito,Figtree,sans-serif;transition:background .15s,color .15s}
+.cv small{margin-left:auto;font:600 15px/1 Figtree,sans-serif}
+.cv a:hover{background:var(--k);color:#fff}
+.to{margin-top:clamp(18px,2.4vw,30px)}
+.to li{display:flex;align-items:center;border-top:2px solid var(--k)}
+.to li:first-child{border-top:0}
+.to a{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 22px;align-items:center;column-gap:16px;padding:14px 0;text-decoration:none}
+.to b{font:700 clamp(25px,3.1vw,36px)/1.1 Gabarito,Figtree,sans-serif}
+.to span{grid-row:2;overflow-wrap:anywhere}
+.to i{display:none;font-style:normal}
+.to .go{grid-row:1/3;grid-column:2}
+.to a:hover b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+button{font:600 16px/1 Figtree,sans-serif;min-height:44px;padding:0 20px;border:2px solid var(--k);border-radius:99px;background:none;color:var(--k);cursor:pointer}
+button:hover{background:var(--k);color:#fff}
+.to button{margin-left:12px;min-width:88px;padding:0 12px}
+@media(max-width:899px){.to .mail a{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){#addr{font-size:clamp(14px,4.05vw,16px)}}
+@media(min-width:640px){.cv{grid-template-columns:1fr 1fr;gap:16px}}
+@media(min-width:900px){
+.to a{grid-template-columns:clamp(200px,21vw,290px) minmax(0,1.1fr) minmax(0,1fr) 22px;padding:17px 0}
+.to b,.to span,.to i,.to .go{grid-row:1;grid-column:auto;display:block}
+}
+</style>
+<section class="band links" id="links" aria-label="Resumes and links">
+  <div class="cv">
+    <a href="#data-analyst-resume">Data Analyst resume <small>2 pages</small></a>
+    <a href="#data-scientist-resume">Data Scientist resume <small>2 pages</small></a>
+  </div>
+  <ul class="to">
+    <li><a href="https://www.linkedin.com/in/mayowaadeboye" target="_blank" rel="noopener"><b>LinkedIn</b><span>Work history and messages</span><i>linkedin.com/in/mayowaadeboye</i><svg class="go" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9"/></svg></a></li>
+    <li><a href="https://github.com/MayowaDATA" target="_blank" rel="noopener"><b>GitHub</b><span>Code for my data science and analytics projects</span><i>github.com/MayowaDATA</i><svg class="go" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9"/></svg></a></li>
+    <li><a href="https://adeboyemayowa86.wixsite.com/data-analytics" target="_blank" rel="noopener"><b>Portfolio site</b><span>About me and my data portfolio</span><i>adeboyemayowa86.wixsite.com</i><svg class="go" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9"/></svg></a></li>
+    <li><a href="https://www.behance.net/mayowaadeboye" target="_blank" rel="noopener"><b>Behance</b><span>Photography and creative work</span><i>behance.net/mayowaadeboye</i><svg class="go" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M7 4h9v9"/></svg></a></li>
+    <li class="mail"><a href="mailto:adeboyemayowa86@gmail.com"><b>Email</b><span id="addr">adeboyemayowa86@gmail.com</span></a><button id="copy" type="button" aria-live="polite">Copy</button></li>
+  </ul>
+</section>
+
+<style>
+.ml{background:var(--blue);color:var(--k)}
+.ml ul{display:grid;gap:0;margin-top:clamp(16px,2vw,28px)}
+.ml li+li{border-top:2px solid var(--k)}
+.ml a{display:block;padding:20px 0 22px;text-decoration:none}
+.ml strong{display:block;font:700 clamp(58px,8vw,104px)/.95 Gabarito,Figtree,sans-serif;letter-spacing:-.03em}
+.ml em{display:block;font-style:normal;font-weight:600;margin-top:4px}
+.ml h3,.bi h3,.ct h3{font-size:clamp(21px,2.1vw,25px);line-height:1.15;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.ml h3{margin:18px 0 8px}
+.ml a:hover h3,.bi a:hover h3,.ct a:hover h3{text-decoration-thickness:4px}
+@media(min-width:760px){.ml ul{grid-template-columns:repeat(3,minmax(0,1fr))}.ml li+li{border-top:0;border-left:2px solid var(--k)}.ml a{height:100%;padding:8px clamp(14px,2.2vw,32px) 4px}.ml li:first-child a{padding-left:0}.ml li:last-child a{padding-right:0}}
+</style>
+<section class="band ml">
+  <h2>Machine learning projects</h2>
+  <ul>
+    <li><a href="https://github.com/MayowaDATA/Telecom-churn-pre" target="_blank" rel="noopener"><strong>79.4%</strong><em>of churners caught in testing</em><h3>Telecom churn prediction</h3><p>Logistic Regression tuned for recall, with a Streamlit app that suggests retention actions. Docker, AWS.</p></a></li>
+    <li><a href="https://github.com/MayowaDATA/SPAM_DETECTION_API" target="_blank" rel="noopener"><strong>98.4%</strong><em>accuracy on text messages</em><h3>SMS spam detection API</h3><p>Naive Bayes classifier served through a FastAPI REST API and packaged with Docker.</p></a></li>
+    <li><a href="https://github.com/MayowaDATA/carsales_predictiion" target="_blank" rel="noopener"><strong>0.942</strong><em>R² on test data</em><h3>Used car price prediction</h3><p>Nine regression models compared on 15,411 CarDekho listings, then a tuned Random Forest. Flask, AWS.</p></a></li>
+  </ul>
+</section>
+
+<style>
+.bi ul{display:grid;column-gap:clamp(24px,5vw,72px);margin-top:clamp(12px,1.6vw,22px)}
+.bi li{border-top:2px solid var(--line)}
+.bi li:first-child{border-top:0}
+.bi a{display:block;height:100%;padding:20px 0;text-decoration:none}
+.bi p{margin-top:8px;color:var(--soft);max-width:36em}
+@media(min-width:640px){.bi ul{grid-template-columns:1fr 1fr}.bi li:nth-child(2){border-top:0}}
+</style>
+<section class="band bi">
+  <h2>Dashboards and analysis</h2>
+  <ul>
+    <li><a href="https://github.com/MayowaDATA/Hr-attrition-workforce-analytics" target="_blank" rel="noopener"><h3>HR attrition dashboard</h3><p>Power BI. Headcount, voluntary attrition and retention drivers across departments.</p></a></li>
+    <li><a href="https://github.com/MayowaDATA/Hospital-Operations-Dashboard" target="_blank" rel="noopener"><h3>Hospital operations dashboard</h3><p>Excel. Admissions, length of stay, bed occupancy and patient flow.</p></a></li>
+    <li><a href="https://github.com/MayowaDATA/Strategic-Plan-Review" target="_blank" rel="noopener"><h3>Strategic business review</h3><p>SQL. Department performance checked against targets over several years, with outliers flagged.</p></a></li>
+    <li><a href="https://github.com/MayowaDATA/BI_Transaction_App" target="_blank" rel="noopener"><h3>BI transaction analytics app</h3><p>Python, Streamlit and Plotly. Transaction volume, value and failure rates with filters and daily trends.</p></a></li>
+  </ul>
+</section>
+
+<style>
+.ct{background:var(--sun);color:var(--k)}
+.ct ul{display:grid;margin-top:clamp(12px,1.6vw,22px)}
+.ct li+li{border-top:2px solid var(--k)}
+.ct a{display:block;padding:18px 0;text-decoration:none}
+.ct p{margin-top:6px}
+@media(min-width:760px){.ct ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px)}.ct li+li{border-top:0}.ct a{padding:8px 0}}
+footer{background:var(--k);color:#fff;padding:22px var(--gut) 26px}
+</style>
+<section class="band ct">
+  <h2>Certificates</h2>
+  <ul>
+    <li><a href="https://drive.google.com/file/d/1XZUW1-7Grh8huk2w4Eaw3oFpgDf1dCPj/view" target="_blank" rel="noopener"><h3>Data Science Bootcamp</h3><p>Five-month programme, completed September 2026</p></a></li>
+    <li><a href="https://drive.google.com/file/d/132nq8LkyVtky7bhPgb_EIAZHXls_Sc67/view" target="_blank" rel="noopener"><h3>Data Analytics Mentorship Program</h3><p>In partnership with Oxford Computer College, completed March 2026</p></a></li>
+    <li><a href="https://drive.google.com/file/d/1vd9qLIphdrbdA06S_8VaDNHtyMgq_pZ4/view" target="_blank" rel="noopener"><h3>ALX Data Analytics</h3><p>Six-month programme, issued February 2024</p></a></li>
+  </ul>
+</section>
+</main>
+<footer>Mayowa Adeboye, Lagos, Nigeria</footer>
+</div>
+
+<style>
+[hidden]{display:none!important}
+.bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:8px max(16px,calc((100vw - 780px)/2));background:var(--pink);color:var(--k)}
+.bar a{padding:10px 0;font-weight:600;text-underline-offset:4px}
+.bar .save{background:var(--sun);padding:10px 20px;border-radius:99px;text-decoration:none}
+.page{max-width:812px;margin:0 auto;padding:clamp(24px,5vw,52px) 16px 72px}
+.page h1{font-size:clamp(34px,6vw,52px)}.page h1:focus{outline:0}
+.page .role{font:700 clamp(20px,2.6vw,25px)/1.2 Gabarito,Figtree,sans-serif;margin:8px 0 12px}
+.page h2{font-size:clamp(25px,3.2vw,31px);margin:38px 0 12px;padding-bottom:8px;border-bottom:4px solid var(--pink)}
+.page h3{font-size:20px;line-height:1.2}
+.page p{margin-bottom:8px}
+.page .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 20px;margin-top:22px}
+.page .job{color:var(--soft);font-weight:600;margin:2px 0 0}
+.page ul{margin:8px 0 0;padding-left:20px;list-style:disc}.page li{margin-bottom:6px}.page li::marker{color:var(--pink)}
+.page a{overflow-wrap:anywhere;text-underline-offset:3px}
+</style>
+<article class="cvv" id="data-analyst-resume" hidden data-pdf="resumes/Mayowa-Adeboye-Data-Analyst-Resume.pdf">
+<nav class="bar"><a href="#links">Back to all links</a><a class="save" href="resumes/Mayowa-Adeboye-Data-Analyst-Resume.pdf" download>Download PDF</a></nav>
+<div class="page"><h1 tabindex="-1">Mayowa Adeboye</h1><p class="role">Data Analyst</p>
+<p class="con">Lagos, Nigeria<br><a href="mailto:adeboyemayowa86@gmail.com">adeboyemayowa86@gmail.com</a><br><a href="https://www.linkedin.com/in/mayowaadeboye" target="_blank" rel="noopener">linkedin.com/in/mayowaadeboye</a><br><a href="https://github.com/MayowaDATA" target="_blank" rel="noopener">github.com/MayowaDATA</a></p>
+<h2>Summary</h2>
+<p>Data Analyst with 4+ years of experience turning messy data into clean datasets, dashboards and reports that drive decisions. Currently in the Innovation &amp; Intelligence department at Redwire, building a cross-sector price tracker, geographic analysis and maps, sector research and an AI agent that automates WhatsApp outreach. Skilled in SQL, Python, Power BI and Excel, with a record of cutting report turnaround by 25% and keeping data accuracy at 99.5% through strict validation.</p>
+<h2>Skills</h2>
+<p><b>Technical Skills:</b> Excel (Power Query, Pivot Tables), Power BI (DAX), SQL, Python (Pandas, Streamlit, Plotly), Tableau, SPSS, Git, Datawrapper, Canva, Google Workspace, Microsoft 365</p>
+<p><b>Analytics:</b> Data Cleaning &amp; Validation, Data Modeling, ETL Pipelines, Statistical Analysis, Data Visualization, Choropleth Mapping, Sector &amp; Market Research</p>
+<p><b>Automation &amp; AI:</b> AI agents for WhatsApp workflows, automated reporting and tracking tools</p>
+<p><b>Core Competencies:</b> Budgeting &amp; Forecasting, Variance Analysis, Cost-Benefit Analysis, KPI Tracking, Price Monitoring</p>
+<p><b>Soft Skills:</b> Problem-Solving, Critical Thinking, Active Listening, Presentation &amp; Communication, Leadership</p>
+<h2>Experience</h2>
+<div class="top"><h3>REDWIRE</h3><span>Nov 2026 – Present</span></div>
+<p class="job">Data Analyst, Innovation &amp; Intelligence</p>
+<ul>
+<li>Built a price tracker that monitors prices across sectors, including local and road transportation and hospitality (hotels).</li>
+<li>Grouped Nigerian states into geopolitical zones in a working dataset and built two pivot tables that answer two specific questions; also created a choropleth map in Datawrapper.</li>
+<li>Built an AI agent on WhatsApp that checks a contact sheet against an existing group, adds new members from the sheet, and sends tailored private invites to anyone who could not be added.</li>
+<li>Researched and compiled a list of content creators based in Benue State for team outreach, applying several criteria to confirm each creator's link to the state.</li>
+<li>Researching and writing a business analysis report on the healthcare sector (in progress).</li>
+<li>Designed a company PowerPoint presentation, completed a Canva design project and created an NDA form.</li>
+</ul>
+<div class="top"><h3>LEITUNGATE LIMITED</h3><span>Oct 2025 – May 2026</span></div>
+<p class="job">Data Analyst</p>
+<ul>
+<li>Maintained 99.5% data accuracy across all verified site assessment and pictorial inspection reports by implementing double-pass validation workflows.</li>
+<li>Reduced report turnaround time and data verification cycles by 25% by redesigning the internal quality check and reconciliation pipeline.</li>
+<li>Identified and corrected critical data anomalies in structural risk assessments, preventing downstream project delays.</li>
+</ul>
+<div class="top"><h3>FREELANCE / CONTRACT ANALYTICS</h3><span>Sep 2024 – Oct 2025</span></div>
+<p class="job">Data Analyst &amp; BI Consultant</p>
+<ul>
+<li>Partnered with clients across functions to clean, model and automate reporting pipelines using Python, SQL and Power BI.</li>
+<li>Built custom interactive dashboards and automated tracking tools, reducing manual monthly reporting effort by over 20%.</li>
+<li>Transformed unstructured, messy datasets into structured relational models for business performance and operational tracking.</li>
+</ul>
+<div class="top"><h3>UNIVERSITY OF LAGOS</h3><span>Jun 2022 – Aug 2024</span></div>
+<p class="job">Research Data Analyst</p>
+<ul>
+<li>Managed end-to-end data pipelines for academic and institutional research surveys, from collection through Google Forms to automated Excel cleaning workflows.</li>
+<li>Produced statistical breakdowns and demographic visualizations, improving data interpretability and research presentation quality for faculty stakeholders.</li>
+<li>Authored clean datasets and summary reports, ensuring strict data hygiene and integrity across multi-phase survey initiatives.</li>
+</ul>
+<h2>Projects</h2>
+<div class="top"><h3>HR Attrition &amp; Workforce Analytics Dashboard</h3><a href="https://github.com/MayowaDATA/Hr-attrition-workforce-analytics" target="_blank" rel="noopener">GitHub</a></div>
+<ul>
+<li>Built an interactive Power BI dashboard tracking headcount, voluntary attrition, demographic distribution and retention drivers across departments.</li>
+<li>Modeled multi-table relational schemas and wrote DAX measures for rolling turnover, tenure cohorts and salary band impacts.</li>
+<li>Designed executive visuals with drill-through filters so HR leadership can isolate high-risk attrition groups.</li>
+</ul>
+<div class="top"><h3>Hospital Operations &amp; Patient Flow Analytics</h3><a href="https://github.com/MayowaDATA/Hospital-Operations-Dashboard" target="_blank" rel="noopener">GitHub</a></div>
+<ul>
+<li>Built a dynamic Excel dashboard tracking admission patterns, average length of stay (ALOS), department bed occupancy and peak patient throughput.</li>
+<li>Cleaned and transformed raw clinical operations records with Power Query, using INDEX/MATCH, XLOOKUP, nested logic and Pivot Tables for automated data staging.</li>
+<li>Added KPI scorecards, variance analysis and interactive slicers to help clinical leadership improve patient throughput.</li>
+</ul>
+<div class="top"><h3>Strategic Business Review &amp; Performance Analysis</h3><a href="https://github.com/MayowaDATA/Strategic-Plan-Review" target="_blank" rel="noopener">GitHub</a></div>
+<ul>
+<li>Wrote complex SQL with window functions (ROW_NUMBER, RANK), CTEs, joins and subqueries to audit multi-year strategic business metrics.</li>
+<li>Benchmarked departmental performance against operational targets, flagging variance outliers and historical trend anomalies.</li>
+<li>Structured normalized reporting views and query pipelines that deliver clean, BI-ready datasets for executive decisions.</li>
+</ul>
+<div class="top"><h3>BI Transaction Analytics Application</h3><a href="https://github.com/MayowaDATA/BI_Transaction_App" target="_blank" rel="noopener">GitHub</a></div>
+<ul>
+<li>Developed an end-to-end transaction analytics web app with Python, Streamlit and Plotly, connected to a relational database.</li>
+<li>Built automated ETL pipelines in Pandas to ingest, clean and validate transaction records, removing manual preprocessing.</li>
+<li>Added multi-parameter filters, automated summary statistics and interactive charts for real-time views of volume trends, operational efficiency, revenue flows and anomalies.</li>
+</ul>
+<h2>Education</h2>
+<p><b>Bachelor of Science, Health Education</b></p>
+<p><a href="https://www.linkedin.com/school/unilag-nigeria/" target="_blank" rel="noopener">University of Lagos</a> · Second Class Upper</p>
+<h2>Certifications</h2>
+<p>ALX Data Certificate · <a href="https://drive.google.com/file/d/1vd9qLIphdrbdA06S_8VaDNHtyMgq_pZ4/view?usp=sharing" target="_blank" rel="noopener">Verified Credential</a></p>
+<p>Data Analytics Mentorship Program, in partnership with Oxford Computer College · <a href="https://drive.google.com/file/d/132nq8LkyVtky7bhPgb_EIAZHXls_Sc67/view?usp=drivesdk" target="_blank" rel="noopener">Verified Credential</a></p>
+</div></article>
+<article class="cvv" id="data-scientist-resume" hidden data-pdf="resumes/Mayowa-Adeboye-Data-Scientist-Resume.pdf">
+<nav class="bar"><a href="#links">Back to all links</a><a class="save" href="resumes/Mayowa-Adeboye-Data-Scientist-Resume.pdf" download>Download PDF</a></nav>
+<div class="page"><h1 tabindex="-1">Mayowa Adeboye</h1><p class="role">Data Scientist</p>
+<p class="con">Lagos, Nigeria<br><a href="mailto:adeboyemayowa86@gmail.com">adeboyemayowa86@gmail.com</a><br><a href="https://www.linkedin.com/in/mayowaadeboye" target="_blank" rel="noopener">linkedin.com/in/mayowaadeboye</a><br><a href="https://github.com/MayowaDATA" target="_blank" rel="noopener">github.com/MayowaDATA</a></p>
+<h2>Summary</h2>
+<p>Data Scientist with 4+ years of experience in data roles and hands-on machine learning projects taken from raw data to deployed apps on AWS: a churn model that catches 79% of churners, an NLP spam API with 98% accuracy and a price model with an R² of 0.94. Currently in the Innovation &amp; Intelligence department at Redwire, building an AI agent that automates WhatsApp outreach and a cross-sector price tracker. Skilled in Python, SQL, Scikit-Learn, FastAPI, Docker and AWS, with a record of keeping data accuracy at 99.5% through strict validation.</p>
+<h2>Skills</h2>
+<p><b>Languages &amp; Libraries:</b> Python (Pandas, NumPy, Scikit-Learn, XGBoost, NLTK, Matplotlib, Seaborn, Plotly), SQL (MySQL, PostgreSQL), R</p>
+<p><b>Machine Learning &amp; NLP:</b> Classification, Regression, Supervised &amp; Unsupervised Learning, Text Classification, Feature Engineering, Hyperparameter Tuning, Cross-Validation, Model Evaluation</p>
+<p><b>Deployment &amp; Cloud:</b> FastAPI, Flask, Streamlit, Docker, AWS (Elastic Beanstalk, S3, CodePipeline), REST APIs, Git, CI/CD</p>
+<p><b>Analytics &amp; BI:</b> Power BI (DAX), Excel (Power Query, Pivot Tables), Datawrapper, Exploratory Data Analysis, Statistical Testing, A/B Testing</p>
+<p><b>Automation &amp; AI:</b> AI agents for WhatsApp workflows, automated reporting and tracking tools</p>
+<p><b>Soft Skills:</b> Problem-Solving, Critical Thinking, Presentation &amp; Communication, Team Leadership</p>
+<h2>Machine learning projects</h2>
+<div class="top"><h3>Telecom Churn Prediction &amp; Retention Engine</h3><a href="https://github.com/MayowaDATA/Telecom-churn-pre" target="_blank" rel="noopener">GitHub</a></div>
+<ul>
+<li>Built an end-to-end churn model on the Telco Customer Churn dataset, with Scikit-Learn pipelines for imputation, scaling and one-hot encoding.</li>
+<li>Compared Random Forest and Logistic Regression, then tuned Logistic Regression for recall with 5-fold GridSearchCV: it catches 79.4% of churners in testing (ROC-AUC 0.845).</li>
+<li>Deployed a Streamlit app that scores each customer and suggests retention actions, containerized with Docker on AWS Elastic Beanstalk, with model files stored in Amazon S3.</li>
+</ul>
+<div class="top"><h3>SMS Spam Detection API</h3><a href="https://github.com/MayowaDATA/SPAM_DETECTION_API" target="_blank" rel="noopener">GitHub</a></div>
+<ul>
+<li>Cleaned SMS text with regex, NLTK stop-word removal and Porter stemming, then built Bag of Words features (one-  and two-word n-grams), compared against TF-IDF.</li>
+<li>Trained a Multinomial Naive Bayes classifier that reached 98.4% accuracy, with 95% precision and 93% recall on spam.</li>
+<li>Served predictions through a FastAPI REST API with Pydantic input validation, loading the model once at startup, and packaged the service with Docker.</li>
+</ul>
+<div class="top"><h3>Used Car Price Prediction</h3><a href="https://github.com/MayowaDATA/carsales_predictiion" target="_blank" rel="noopener">GitHub</a></div>
+<ul>
+<li>Compared nine regression models, from Linear Regression to XGBoost, on 15,411 CarDekho listings; a Random Forest tuned with RandomizedSearchCV reached an R² of 0.942 on test data.</li>
+<li>Built preprocessing with missing-value imputation, outlier handling, OneHotEncoder, StandardScaler and ColumnTransformer.</li>
+<li>Deployed the Flask app to AWS Elastic Beanstalk with Gunicorn, set up CI/CD through AWS CodePipeline, and loaded model files from S3 on demand.</li>
+</ul>
+<div class="top"><h3>BI Transaction Analytics App</h3><a href="https://github.com/MayowaDATA/BI_Transaction_App" target="_blank" rel="noopener">GitHub</a></div>
+<ul>
+<li>Built a Streamlit dashboard with Python, SQL and Plotly that pulls transaction records from a MySQL database.</li>
+<li>Wrote ETL steps in Pandas that clean and validate dates and categories before analysis.</li>
+<li>Added KPI cards for volume, value, success and failure rates and latency, with date and type filters, daily trend charts and a searchable transaction table.</li>
+</ul>
+<p>More Power BI, Excel and SQL projects: <a href="https://github.com/MayowaDATA" target="_blank" rel="noopener">github.com/MayowaDATA</a></p>
+<h2>Experience</h2>
+<div class="top"><h3>REDWIRE</h3><span>Nov 2026 – Present</span></div>
+<p class="job">Data Analyst, Innovation &amp; Intelligence</p>
+<ul>
+<li>Built an AI agent on WhatsApp that checks a contact sheet against an existing group, adds new members from the sheet, and sends tailored private invites to anyone who could not be added.</li>
+<li>Built a price tracker that monitors prices across sectors, including local and road transportation and hospitality (hotels).</li>
+<li>Grouped Nigerian states into geopolitical zones in a working dataset, built two pivot tables that answer specific questions from it, and created a choropleth map in Datawrapper.</li>
+<li>Researched and compiled a list of content creators based in Benue State for team outreach, applying several criteria to confirm each creator's link to the state.</li>
+<li>Researching and writing a business analysis report on the healthcare sector (in progress).</li>
+</ul>
+<div class="top"><h3>LEITUNGATE LIMITED</h3><span>Oct 2025 – May 2026</span></div>
+<p class="job">Data Analyst</p>
+<ul>
+<li>Maintained 99.5% data accuracy across all verified site assessment and pictorial inspection reports by implementing double-pass validation workflows.</li>
+<li>Reduced report turnaround time and data verification cycles by 25% by redesigning the internal quality check and reconciliation pipeline.</li>
+<li>Identified and corrected critical data anomalies in structural risk assessments, preventing downstream project delays.</li>
+</ul>
+<div class="top"><h3>FREELANCE / CONTRACT ANALYTICS</h3><span>Sep 2024 – Oct 2025</span></div>
+<p class="job">Data Analyst &amp; BI Consultant</p>
+<ul>
+<li>Partnered with clients across functions to clean, model and automate reporting pipelines using Python, SQL and Power BI.</li>
+<li>Built custom interactive dashboards and automated tracking tools, reducing manual monthly reporting effort by over 20%.</li>
+<li>Transformed unstructured, messy datasets into structured relational models for business performance and operational tracking.</li>
+</ul>
+<div class="top"><h3>UNIVERSITY OF LAGOS</h3><span>Jun 2022 – Aug 2024</span></div>
+<p class="job">Research Data Analyst</p>
+<ul>
+<li>Managed end-to-end data pipelines for academic and institutional research surveys, from collection through Google Forms to automated Excel cleaning workflows.</li>
+<li>Produced statistical breakdowns and demographic visualizations, improving data interpretability and research presentation quality for faculty stakeholders.</li>
+<li>Authored clean datasets and summary reports, ensuring strict data hygiene and integrity across multi-phase survey initiatives.</li>
+</ul>
+<h2>Education</h2>
+<p><b>Bachelor of Science, Health Education</b></p>
+<p><a href="https://www.linkedin.com/school/unilag-nigeria/" target="_blank" rel="noopener">University of Lagos</a> · Second Class Upper</p>
+<h2>Certifications</h2>
+<p>Data Science Bootcamp Certificate · <a href="https://drive.google.com/file/d/1XZUW1-7Grh8huk2w4Eaw3oFpgDf1dCPj/view?usp=drivesdk" target="_blank" rel="noopener">Verified Credential</a></p>
+<p>ALX Data Certificate · <a href="https://drive.google.com/file/d/1vd9qLIphdrbdA06S_8VaDNHtyMgq_pZ4/view?usp=sharing" target="_blank" rel="noopener">Verified Credential</a></p>
+<p>Data Analytics Mentorship Program, in partnership with Oxford Computer College · <a href="https://drive.google.com/file/d/132nq8LkyVtky7bhPgb_EIAZHXls_Sc67/view?usp=drivesdk" target="_blank" rel="noopener">Verified Credential</a></p>
+</div></article>
+
+<script>
+{
+  const btn = document.getElementById('copy'), addr = document.getElementById('addr');
+  let timer;
+  btn.addEventListener('click', async () => {
+    let done = false;
+    try { await navigator.clipboard.writeText(addr.textContent); done = true; }
+    catch { getSelection().selectAllChildren(addr); }
+    btn.textContent = done ? 'Copied' : 'Selected';
+    clearTimeout(timer);
+    timer = setTimeout(() => { btn.textContent = 'Copy'; }, 2000);
+  });
+
+  // Each resume is a view inside this page: #data-analyst-resume and #data-scientist-resume.
+  const home = document.getElementById('home'), views = [...document.querySelectorAll('.cvv')];
+  let homeY = 0;
+  const show = () => {
+    const id = location.hash.slice(1), open = views.find(v => v.id === id);
+    if (open && !home.hidden) homeY = scrollY;
+    const back = !open && home.hidden;
+    home.hidden = !!open;
+    views.forEach(v => { v.hidden = v !== open; });
+    if (open) {
+      scrollTo(0, 0);
+      open.querySelector('h1').focus({preventScroll: true});
+    } else if (back) scrollTo(0, homeY);
+  };
+  addEventListener('hashchange', show);
+  show();
+
+}
+</script>
+</body>
+</html>
